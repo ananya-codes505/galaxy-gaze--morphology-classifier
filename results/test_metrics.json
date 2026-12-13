@@ -1,0 +1,16 @@
+{
+  "split": "test",
+  "epoch": 4,
+  "review_rule": "smallest_top_two_probability_gap",
+  "test_images": 2651,
+  "accuracy": 0.8223311957751792,
+  "macro_f1": 0.8062240225810514,
+  "total_errors": 471,
+  "reviewed": 265,
+  "errors_surfaced": 158,
+  "share_of_errors_surfaced": 0.3354564755838641,
+  "random_expected_errors": 47.082233119577516,
+  "lift_over_random": 3.3558306293314106,
+  "errors_outside_queue": 313,
+  "accuracy_outside_queue": 0.8688181056160938
+}
